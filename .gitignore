@@ -97,3 +97,10 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Local AGENTS.md symlink -> CLAUDE.md (git core.symlinks=false на Windows ломает его при checkout)
+/AGENTS.md
+
+# Local OpenCode config and workspace files
+/opencode.json
+/.opencode/
