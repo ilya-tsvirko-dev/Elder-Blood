@@ -59,5 +59,8 @@ TagManager:
   - name: Debug
     uniqueID: 2512213623
     locked: 0
+  - name: IgnoreTorchlight
+    uniqueID: 449025075
+    locked: 0
   m_RenderingLayers:
   - Default
